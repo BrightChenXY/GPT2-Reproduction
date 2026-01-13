@@ -1,0 +1,19 @@
+# Python-generated files
+# __pycache__/
+# *.py[oc]
+# build/
+# dist/
+# wheels/
+# *.egg-info
+
+# Virtual environments
+# .venv
+
+# ignore all files
+*
+
+# un-ignore
+!.gitignore
+!README.md
+!play.ipynb
+!train_gpt2.py
